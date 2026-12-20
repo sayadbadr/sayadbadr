@@ -14,7 +14,7 @@
 > I'm a **beginner, Cybersecurity Software Developer, self learning**. I am currently developing my skills in **C programming, assembly** and **penetration testing skills**, building my foundations from scratch with a focus on understanding how systems actually work from the inside, in memory, and under stress.
 ---
 
-[![Elite 1337 rank](https://www.elite-1337.app/api/card/269511.svg?t=epywMrm2FM6lIejO0rzLoG9ED4-ctTkK4zS9pDE4_pk&theme=midnight&art=blocks)](https://www.elite-1337.app)
+[![Elite 1337 rank](https://www.elite-1337.app/api/card/269511.svg?t=epywMrm2FM6lIejO0rzLoG9ED4-ctTkK4zS9pDE4_pk&theme=auto&art=blocks)](https://www.elite-1337.app)
 
 --
 <details>
